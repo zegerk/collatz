@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.wrangler/
+.dev.vars
+*.tsbuildinfo
+
+# Local agent skill docs (vendored third-party reference material)
+.github/skills/
