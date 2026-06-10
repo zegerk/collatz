@@ -790,6 +790,7 @@ export default function App() {
   };
 
   const CHANGELOG = [
+    { version: 'v1.8.2', date: '2026-06-10', changes: ['Open-sourced! Added a "Contribute on GitHub" link so anyone can explore the code and contribute'] },
     { version: 'v1.8.1', date: '2026-06-09', changes: ['Expanded the offline OEIS library to ~100 sequences with 59 formula-backed entries (nonagonal/decagonal & centered figurate numbers, pyramidal numbers, sums of cubes, binomial columns, more power and Lucas-style recurrences)', 'OEIS dropdown now lists every match (scrollable) and tags each result as "formula" (unlimited paths) or "fixed" (bundled terms)', 'Sequences without a closed form now explain that their path count is fixed to the bundled terms'] },
     { version: 'v1.8.0', date: '2026-06-09', changes: ['New OEIS Lookup with autosuggest — search by A-number or name and a match loads instantly', 'Offline library of ~100 classic integer sequences (primes, Fibonacci, Catalan, partitions, Bell, Motzkin, figurate numbers, and more)', 'Formula-backed sequences generate as many starting paths as the slider allows, instead of being capped at the bundled term count'] },
     { version: 'v1.7.0', date: '2026-06-09', changes: ['New "Odd Multiples of 3" seed method (3, 9, 15, 21... = 6k+3, A016945)', 'Raised Mersenne safe path cap to 500 thanks to the faster engine', 'Recalibrated heavy-sequence unlock limits to empirically computable values'] },
@@ -978,15 +979,25 @@ export default function App() {
                 </section>
 
                 <div className="pt-4 border-t border-[#2A2A2E] flex justify-between items-center">
-                  <a 
-                    href="https://en.wikipedia.org/wiki/Collatz_conjecture" 
-                    target="_blank" 
-                    rel="noreferrer"
-                    className="text-[11px] text-gray-500 flex items-center gap-1 hover:text-[#61AFEF] transition-colors"
-                  >
-                    Read on Wikipedia <ExternalLink className="w-2.5 h-2.5" />
-                  </a>
-                  <p className="text-[10px] text-gray-600 italic uppercase">Theoretical Math Lab v1.8.1</p>
+                  <div className="flex items-center gap-4">
+                    <a 
+                      href="https://en.wikipedia.org/wiki/Collatz_conjecture" 
+                      target="_blank" 
+                      rel="noreferrer"
+                      className="text-[11px] text-gray-500 flex items-center gap-1 hover:text-[#61AFEF] transition-colors"
+                    >
+                      Read on Wikipedia <ExternalLink className="w-2.5 h-2.5" />
+                    </a>
+                    <a 
+                      href="https://github.com/zegerk/collatz" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="text-[11px] text-gray-500 flex items-center gap-1 hover:text-[#98C379] transition-colors"
+                    >
+                      Contribute on GitHub <ExternalLink className="w-2.5 h-2.5" />
+                    </a>
+                  </div>
+                  <p className="text-[10px] text-gray-600 italic uppercase">Theoretical Math Lab v1.8.2</p>
                 </div>
               </div>
             </motion.div>
@@ -1331,7 +1342,7 @@ export default function App() {
             onClick={() => setIsChangelogOpen(true)}
             className="bg-[#2A2A2E] px-2 py-0.5 rounded text-gray-400 cursor-pointer hover:bg-[#323238] hover:text-[#61AFEF] transition-all flex items-center gap-1.5 active:scale-95"
           >
-            v1.8.1
+            v1.8.2
             <div className="w-1 h-1 rounded-full bg-[#61AFEF] animate-pulse" />
           </button>
         </div>
